@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yakub Pasha Shaik - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">Yakub Pasha Shaik</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Hi, I'm Yakub Pasha Shaik</h1>
+                <p class="hero-subtitle">Data Engineer| ETL Developer | Problem Solver | Tech Enthusiast</p>
+                <p class="hero-description">Creating elegant solutions to complex problems through code</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>I'm a passionate developer with a strong foundation in python development and software engineering. I love building applications that solve real-world problems and make a positive impact.</p>
+                    <p>With expertise in multiple programming languages and frameworks, I'm committed to writing clean, efficient code and continuously learning new technologies.</p>
+                    <p>When I'm not coding, you can find me exploring new technologies, contributing to open source, or working on personal projects.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Languages</h3>
+                    <ul>
+                        <li>Python</li>
+                        <li>AWS Services</li>
+                        <li>Pyspark</li>
+                        <li>SQL</li>
+                        <li>Git</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Frameworks & Libraries</h3>
+                    <ul>
+                        <li>Django</li>
+                        <li>Flask</li>
+                        <li>Node.js</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Tools & Technologies</h3>
+                    <ul>
+                        <li>Git/GitHub</li>
+                        <li>opencode</li>
+                        <li>VS Code</li>
+                        <li>RESTful APIs</li>
+                        <li>Claude Code</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Other Skills</h3>
+                    <ul>
+                        <li>Problem Solving</li>
+                        <li>Agile Development</li>
+                        <li>Database Design</li>
+                        <li>UI/UX Basics</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <h2 class="section-title">Work Experience</h2>
+            <div class="experience-timeline">
+                <div class="experience-item">
+                    <div class="experience-header">
+                        <h3>Job Title 1</h3>
+                        <span class="experience-date">Oct 2023 - Present</span>
+                    </div>
+                    <p class="experience-company">Leading Torch India</p>
+                    <p class="experience-description">
+                        ▸Reduced manual data entry by 80% by engineering a fully automated ingestion system that unified data 
+                        from 5+ disparate sources into a single consolidated database.
+                        ▸ Delivered zero-touch weekly reporting by building Python automation scripts that generate and upload 
+                        extract files directly to SharePoint, feeding Power BI dashboards consumed by business stakeholders.
+                        ▸ Achieved 100% serverless file processing by developing AWS Lambda functions — eliminating all 
+                        manual intervention from a previously human-dependent workflow.
+                        ▸ Improved data reliability and analyst productivity by designing formal data models and documenting end
+                        to-end data flows, creating a single source of truth for cross-team reporting.
+                        ▸ Accelerated data availability from source to dashboard by architecting scalable ETL pipelines handling 
+                        extraction, transformation, and loading across structured and semi-structured data formats.
+                    </p>
+                </div>
+                <div class="experience-item">
+                    <div class="experience-header">
+                        <h3>Data Science Intern</h3>
+                        <span class="experience-date">Jun 2023 - Sep 2023</span>
+                    </div>
+                    <p class="experience-company">Innomatics research Labs</p>
+                    <p class="experience-description">
+                        ▸ Built and evaluated ML models for student performance prediction and content recommendation, applying 
+                        Scikit-learn pipelines and Pandas for preprocessing on real EdTech datasets.
+                        ▸ Contributed to full model lifecycle — data preprocessing, feature engineering, training, and performance 
+                        evaluation — on production-grade datasets using Python.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>Electronic Parts Catalog — Vehicle Parts E-Commerce Platform</h3>
+                    </div>
+                    <p class="project-description">
+                        ▸ Architected a fully serverless data platform on AWS using S3, Glue, Lambda, and CloudWatch — 
+                        enabling real-time pipeline orchestration for an e-commerce ordering system.
+                        ▸ Cut pipeline development time by standardising ETL processes with AWS Glue Jobs, automating data 
+                        extraction, transformation, and loading at scale.
+                        ▸ Ensured analytics-ready data by implementing data quality checks and integrity validation, directly 
+                        enabling accurate business reporting and customer-facing analytics.
+                    </p>
+                    <div class="project-tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">Pyspark</span>
+                        <span class="tag">API</span>
+                        <span class="tag">SQL</span>
+                        <span class="tag">AWS</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link">View Project</a>
+                        <a href="#" class="project-link">Source Code</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>Early Parkinson’s Disease Prediction System</h3>
+                    </div>
+                    <p class="project-description">
+                        Developed a machine learning-based system to predict Parkinson’s Disease at an early stage using biomedical voice measurements and speech datasets from Kaggle.
+                        Implemented data preprocessing, clustering, and classification techniques to analyze speech abnormalities associated with Parkinson’s Disease.
+                    </p>
+                    <div class="project-tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">Scikit-learn</span>
+                        <span class="tag">Pandas</span>
+                        <span class="tag">ML</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link">View Project</a>
+                        <a href="#" class="project-link">Source Code</a>
+                    </div>
+                </div>
+
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="contact-description">I'm always interested in hearing about new projects and opportunities.</p>
+            <div class="contact-links">
+                <a href="mailto:your.email@example.com" class="contact-link">
+                    <span class="contact-icon">✉</span>
+                    <span>ypasha607@gmail.com</span>
+                </a>
+                <a href="https://www.linkedin.com/in/yakubpashashaik/" target="_blank" class="contact-link">
+                    <span class="contact-icon">in</span>
+                    <span>LinkedIn</span>
+                </a>
+                <a href="https://github.com/Yakubshaik" target="_blank" class="contact-link">
+                    <span class="contact-icon">⚙</span>
+                    <span>GitHub</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Your Name. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
